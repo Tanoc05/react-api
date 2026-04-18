@@ -2,6 +2,7 @@ import { useState,useEffect } from 'react'
 import ActorCard from './ActorCard';
 import axios from 'axios'
 
+//non ancore completato
 
 function App() {
 
