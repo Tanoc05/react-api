@@ -2,7 +2,7 @@ function ActorCard(props){
 
     return (
         <>
-            <div className="rounded-md bg-slate-600 text-white text-center">
+            <div className="w-[350px] rounded-md bg-slate-600 text-white text-center p-5">
                 <p id="nome" className="mb-2 text-lg">{props.actor.name}</p>
                 <div className="flex flex-col gap-2 items-center">
                     <img className="rounded-sm w-48 h-72 object-cover" src={props.actor.image} alt="" />
@@ -12,8 +12,9 @@ function ActorCard(props){
                     </div>
                     <p className="text-sm">{props.actor.biography}</p>
                     <div className="text-red-400">
-                        <p className="font-bold">Known For</p>
-                        <p>{props.actor.known_for}</p>
+
+                        <p className="font-bold">Known Forå</p>
+                        <p>{props.actor.known_for ? props.actor.known_for : props.actor.most_famous_movies}</p>
                     </div>
                     <div className="text-amber-300">
                         <p>Awards</p>

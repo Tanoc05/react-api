@@ -27,11 +27,20 @@ function App() {
 
   return (
     <>
-      <div className='bg-slate-300 grid grid-cols-3 gap-3 mx-auto'>
-        {actors.map((actor) => (
-          <ActorCard key={actor.id} actor={actor}/>
-        ))}
-      </div>
+    <div className='bg-slate-600 text-white text-center py-3'>
+      wonderful cast
+    </div>
+    <div className='text-center my-6'>
+      <h2 className='text-[40px] font-bold mt-2'>Actors</h2>
+      <p className='font-medium'>list of actors fetched by api</p>
+    </div>
+    <div className='w-[90%] mt-4 mx-auto grid grid-cols-4 gap-y-6'>
+      {actors.map((actor) => (
+        <ActorCard key={actor.id} actor={actor}/>
+      ))}
+    </div>
+  
+      
     </>
   )
 }
