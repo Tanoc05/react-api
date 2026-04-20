@@ -34,9 +34,10 @@ function App() {
       <h2 className='text-[40px] font-bold mt-2'>Actors</h2>
       <p className='font-medium'>list of actors fetched by api</p>
     </div>
-    <div className='w-[90%] mt-4 mx-auto grid grid-cols-4 gap-y-6'>
-      {actors.map((actor) => (
-        <ActorCard key={actor.id} actor={actor}/>
+    <div className='w-[90%] mt-4 mx-auto grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-y-4'>
+      {actors.map((actor , i) => (
+        <ActorCard key={i} actor={actor}/>
+        //non metto come key l'id perche non e univoco
       ))}
     </div>
   
